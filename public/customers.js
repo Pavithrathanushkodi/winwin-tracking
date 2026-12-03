@@ -32,6 +32,11 @@ window.CUSTOMERS = [
     destinationCity: 'Coimbatore, India',
     deliveryAddress: 'Coimbatore, Tamil Nadu, India',
     estimatedDelivery: '2026-11-27',
+     alert: {
+      title: 'Alert: Paperwork in Progress',
+      message:
+        'Paper working is currently in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
+    },
     updates: [
       {
         date: '2026-11-15',
@@ -138,8 +143,8 @@ window.CUSTOMERS = [
         notes: 'Product is checked, packed and prepared for shipping.',
       },
       {
-        date: '',
-        time: '',
+        date: '2026-12-03',
+        time: '10:00',
         location: 'Dubai, UAE',
         status: 'Shipment Booked',
         notes: 'Courier company is selected and shipment is booked.',
