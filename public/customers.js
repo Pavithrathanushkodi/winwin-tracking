@@ -326,7 +326,7 @@ window.CUSTOMERS = [
        {
         date: '2026-12-04',
         time: '10:00',
-        location: 'Bombay To India, India',
+        location: 'Bombay To Coimbatore, India',
         status: 'In Transit',
         notes: 'Parcel move from Bombay to Coimbatore',
       },
@@ -349,7 +349,7 @@ window.CUSTOMERS = [
   },
     {
     trackingId: '64467130201',
-    customerName: 'RamShankar',
+    customerName: 'Haneefa',
     productName:
       '18 Pro 3 burgundy ',
     orderDate: '2026-12-05',
