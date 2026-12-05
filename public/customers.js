@@ -514,7 +514,7 @@ window.CUSTOMERS = [
       {
         date: '',
         time: '',
-        location: 'Dindigul, Tamil Nadu, India',
+        location: 'Coimbatore, Tamil Nadu, India',
         status: 'Delivered',
         notes: 'Customer receives the product and delivery is confirmed.',
       },
@@ -611,7 +611,7 @@ window.CUSTOMERS = [
       {
         date: '',
         time: '',
-        location: 'Dindigul, Tamil Nadu, India',
+        location: 'Coimbatore, Tamil Nadu, India',
         status: 'Delivered',
         notes: 'Customer receives the product and delivery is confirmed.',
       },
@@ -708,7 +708,7 @@ window.CUSTOMERS = [
       {
         date: '',
         time: '',
-        location: 'Dindigul, Tamil Nadu, India',
+        location: 'Coimbatore, Tamil Nadu, India',
         status: 'Delivered',
         notes: 'Customer receives the product and delivery is confirmed.',
       },
