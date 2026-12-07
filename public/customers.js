@@ -381,8 +381,8 @@ window.CUSTOMERS = [
         notes: 'Parcel Reach On Coimbatore Hub',
       },
       {
-        date: '',
-        time: '',
+        date: '2026-12-07',
+        time: '5:00',
         location: 'Coimbatore, Tamil Nadu, India',
         status: 'Delivered',
         notes: 'Customer receives the product and delivery is confirmed.',
