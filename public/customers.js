@@ -378,7 +378,7 @@ window.CUSTOMERS = [
         time: '11:00',
         location: 'Coimbatore, Tamil Nadu, India',
         status: 'Out for Delivery',
-        notes: 'Parcel is with the local delivery agent.',
+        notes: 'Parcel Reach On Coimbatore Hub',
       },
       {
         date: '',
