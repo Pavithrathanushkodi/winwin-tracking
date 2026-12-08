@@ -1072,7 +1072,7 @@ window.CUSTOMERS = [
     trackingId: '64467130208',
     customerName: 'Suriya Prabakaran GT',
     productName:
-     '18 Pro Max 256 gb',
+     '18 Pro 256 Burgundy',
     orderDate: '2026-12-07',
     originCity: 'Honkong, China',
     destinationCity: 'Coimbatore, India',
