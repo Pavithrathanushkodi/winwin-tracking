@@ -208,7 +208,7 @@ window.CUSTOMERS = [
     originCity: 'One Deira Mall, Dubai, UAE',
     destinationCity: 'Coimbatore, India',
     deliveryAddress: 'Coimbatore, Tamil Nadu, India',
-    estimatedDelivery: '2026-12-15',
+    estimatedDelivery: '2026-12-18',
     updates: [
       {
         date: '2026-11-27',
@@ -932,21 +932,21 @@ window.CUSTOMERS = [
         notes: 'Product is checked, packed and prepared for shipping.',
       },
       {
-        date: '',
+        date: '2026-12-09',
         time: '',
         location: 'Dubai, UAE',
         status: 'Shipment Booked',
         notes: 'Courier company is selected and shipment is booked.',
       },
       {
-        date: '',
+        date: '2026-12-09',
         time: '',
         location: 'Dubai, UAE',
         status: 'Picked Up',
         notes: 'Courier collects the parcel.',
       },
       {
-        date: '',
+        date: '2026-12-09',
         time: '',
         location: 'Dubai, UAE',
         status: 'In Transit',
