@@ -1090,7 +1090,7 @@ window.CUSTOMERS = [
   {
     trackingId: '64467130209',
     customerName: 'Sathish',
-    productName: '18 Pro Max 256 burgundy',
+    productName: '18 Pro 256 burgundy',
     orderDate: '2026-12-08',
     originCity: 'One Deira Mall, Dubai, UAE',
     destinationCity: 'Coimbatore, India',
@@ -1187,7 +1187,7 @@ window.CUSTOMERS = [
    {
     trackingId: '64467130210',
     customerName: 'Mukesh Bharathi',
-    productName: '18 Pro Max 256 burgundy',
+    productName: '18 Pro 256 burgundy',
     orderDate: '2026-12-08',
     originCity: 'One Deira Mall, Dubai, UAE',
     destinationCity: 'Coimbatore, India',
