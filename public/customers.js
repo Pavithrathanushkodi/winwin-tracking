@@ -32,7 +32,7 @@ window.CUSTOMERS = [
     destinationCity: 'Coimbatore, India',
     deliveryAddress: 'Coimbatore, Tamil Nadu, India',
     estimatedDelivery: '2026-12-07',
-     alert: {
+    alert: {
       title: 'Alert: Paperwork in Progress',
       message:
         'Paper working is currently in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
@@ -106,8 +106,7 @@ window.CUSTOMERS = [
   {
     trackingId: '64467130196',
     customerName: 'RamShankar',
-    productName:
-      '15 Pro Max natural 2 esim',
+    productName: '15 Pro Max natural 2 esim',
     orderDate: '2026-11-30',
     originCity: 'One Deira Mall, Dubai, UAE',
     destinationCity: 'Coimbatore, India',
@@ -156,7 +155,7 @@ window.CUSTOMERS = [
         status: 'Picked Up',
         notes: 'Courier collects the parcel.',
       },
-       {
+      {
         date: '2026-12-07',
         time: '11:00',
         location: 'Dubai, UAE',
@@ -166,16 +165,17 @@ window.CUSTOMERS = [
       {
         date: '',
         time: '',
-        location: 'Bombay India',
+        location: 'Bombay, India',
         status: 'In Transit',
         notes: 'Parcel Reach Bombay',
       },
       {
         date: '',
         time: '',
-        location: 'Bombay India',
+        location: 'Bombay, India',
         status: 'In Transit',
-        notes: 'Paperwork Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
+        notes:
+          'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
       },
       {
         date: '',
@@ -200,11 +200,10 @@ window.CUSTOMERS = [
       },
     ],
   },
- {
+  {
     trackingId: '64467130199',
     customerName: 'Dhanesh',
-    productName:
-      '18 Pro Max 512 GB',
+    productName: '18 Pro Max 512 GB',
     orderDate: '2026-11-27',
     originCity: 'One Deira Mall, Dubai, UAE',
     destinationCity: 'Coimbatore, India',
@@ -261,9 +260,9 @@ window.CUSTOMERS = [
         notes: 'Parcel moves between courier UAE hubs to Bombay destinations.',
       },
       {
-        date: '2026-12-07',
-        time: '11:00',
-        location: 'Dubai To Bombay, India',
+        date: '',
+        time: '',
+        location: 'Bombay, India',
         status: 'In Transit',
         notes: 'Parcel Reach on Bombay',
       },
@@ -272,12 +271,13 @@ window.CUSTOMERS = [
         time: '',
         location: 'Bombay, India',
         status: 'In Transit',
-        notes: 'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
+        notes:
+          'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
       },
       {
         date: '',
         time: '',
-        location: 'Bombay, India',
+        location: 'Bombay to Coimbatore, India',
         status: 'In Transit',
         notes: 'Parcel moves between courier hubs and destinations (Bombay to Coimbatore).',
       },
@@ -297,107 +297,26 @@ window.CUSTOMERS = [
       },
     ],
   },
-  
+  // {
+  //   trackingId: '64467130200',
+  //   customerName: 'Pranav Shyam',
+  //   productName: '18 Duo 512 GB silver 1Pc',
+  //   orderDate: '2026-10-24',
+  //   originCity: 'One Deira Mall, Dubai, UAE',
+  //   destinationCity: 'Coimbatore, India',
+  //   deliveryAddress: 'Coimbatore, Tamil Nadu, India',
+  //   estimatedDelivery: '2026-12-08',
+  //   updates: [ ... ],
+  // },
   {
-    trackingId: '64467130200',
-    customerName: 'Pranav Shyam',
-    productName:
-      '18 Duo 512 GB silver 1Pc',
-    orderDate: '2026-10-24',
-    originCity: 'One Deira Mall, Dubai, UAE',
-    destinationCity: 'Coimbatore, India',
-    deliveryAddress: 'Coimbatore, Tamil Nadu, India',
-    estimatedDelivery: '2026-12-08',
-    updates: [
-      {
-        date: '2026-10-24',
-        time: '10:00',
-        location: 'One Deira Mall, Dubai, UAE',
-        status: 'Order Placed',
-        notes: 'Customer purchases a product through the website.',
-      },
-      {
-        date: '2026-10-24',
-        time: '11:30',
-        location: 'One Deira Mall, Dubai, UAE',
-        status: 'Payment Confirmed',
-        notes: 'Payment is verified (UPI, card, cash on delivery, etc.).',
-      },
-      {
-        date: '2026-10-25',
-        time: '12:00',
-        location: 'One Deira Mall, Dubai, UAE',
-        status: 'Order Processing',
-        notes: 'Admin verifies the order, product, quantity and customer details.',
-      },
-      {
-        date: '2026-10-28',
-        time: '',
-        location: 'One Deira Mall, Dubai, UAE',
-        status: 'Packed',
-        notes: 'Product is checked, packed and prepared for shipping.',
-      },
-      {
-        date: '2026-10-31',
-        time: '',
-        location: 'Dubai, UAE',
-        status: 'Shipment Booked',
-        notes: 'Courier company is selected and shipment is booked.',
-      },
-      {
-        date: '2026-11-05',
-        time: '',
-        location: 'Dubai, UAE',
-        status: 'Picked Up',
-        notes: 'Courier collects the parcel.',
-      },
-      {
-        date: '2026-11-15',
-        time: '11:00',
-        location: 'Dubai To Bombay, India',
-        status: 'In Transit',
-        notes: 'Parcel moves between courier hubs to Bombay.',
-      },
-       {
-        date: '2026-12-01',
-        time: '11:00',
-        location: 'Bombay, India',
-        status: 'In Transit',
-        notes: 'Parcel Reach on Bombay, Paerwork is in progress',
-      },
-       {
-        date: '2026-12-04',
-        time: '10:00',
-        location: 'Bombay To Coimbatore, India',
-        status: 'In Transit',
-        notes: 'Parcel move from Bombay to Coimbatore',
-      },
-        
-      {
-        date: '2026-12-07',
-        time: '11:00',
-        location: 'Coimbatore, Tamil Nadu, India',
-        status: 'Out for Delivery',
-        notes: 'Parcel Reach On Coimbatore Hub',
-      },
-      {
-        date: '2026-12-07',
-        time: '5:00',
-        location: 'Coimbatore, Tamil Nadu, India',
-        status: 'Delivered',
-        notes: 'Customer receives the product and delivery is confirmed.',
-      },
-    ],
-  },
-    {
     trackingId: '64467130201',
     customerName: 'Haneefa',
-    productName:
-      '18 Pro 3 burgundy ',
+    productName: '18 Pro 3 burgundy',
     orderDate: '2026-12-05',
     originCity: 'One Deira Mall, Dubai, UAE',
     destinationCity: 'Dindigul, India',
-    deliveryAddress: 'JMS SARBATH COMPANY, 26/4 Natarsha Street,Begambur, Dindigul, Tamil Nadu, India',
+    deliveryAddress:
+      'JMS SARBATH COMPANY, 26/4 Natarsha Street, Begambur, Dindigul, Tamil Nadu, India',
     estimatedDelivery: '2026-12-25',
     updates: [
       {
@@ -422,8 +341,8 @@ window.CUSTOMERS = [
         notes: 'Admin verifies the order, product, quantity and customer details.',
       },
       {
-        date: '',
-        time: '',
+        date: '2026-12-09',
+        time: '11:00',
         location: 'One Deira Mall, Dubai, UAE',
         status: 'Packed',
         notes: 'Product is checked, packed and prepared for shipping.',
@@ -465,15 +384,15 @@ window.CUSTOMERS = [
       },
     ],
   },
-      {
+  {
     trackingId: '64467130202',
     customerName: 'Aditya Ranganathan',
-    productName:
-      '18 Pro 2 units , 18 Pro Max 2 Units ',
+    productName: '18 Pro 2 units, 18 Pro Max 2 Units',
     orderDate: '2026-11-25',
     originCity: 'One Deira Mall, Dubai, UAE',
     destinationCity: 'Coimbatore, India',
     deliveryAddress: 'Coimbatore, Tamil Nadu, India',
+    truckBetweenTransitAndOut: true,
     estimatedDelivery: '2026-12-12',
     updates: [
       {
@@ -522,7 +441,7 @@ window.CUSTOMERS = [
         date: '2026-12-02',
         time: '12:00',
         location: 'Dubai, UAE',
-        status: 'InTransit',
+        status: 'In Transit',
         notes: 'Parcel move from Dubai to Bombay, India',
       },
       {
@@ -532,14 +451,15 @@ window.CUSTOMERS = [
         status: 'In Transit',
         notes: 'Parcel reach Bombay.',
       },
-       {
+      {
         date: '2026-12-05',
         time: '12:00',
         location: 'Bombay, India',
         status: 'In Transit',
-        notes: 'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
+        notes:
+          'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
       },
-       {
+      {
         date: '2026-12-07',
         time: '12:00',
         location: 'Bombay, India',
@@ -547,7 +467,7 @@ window.CUSTOMERS = [
         notes: 'Paperwork Clearance Finished.',
       },
       {
-        date: '',
+        date: '2026-12-09',
         time: '',
         location: 'Bombay to Coimbatore, India',
         status: 'In Transit',
@@ -556,7 +476,7 @@ window.CUSTOMERS = [
       {
         date: '',
         time: '',
-        location: 'Coimbatore to Dindigul, Tamil Nadu, India',
+        location: 'Coimbatore, Tamil Nadu, India',
         status: 'Out for Delivery',
         notes: 'Parcel is with the local delivery agent.',
       },
@@ -569,15 +489,15 @@ window.CUSTOMERS = [
       },
     ],
   },
-       {
+  {
     trackingId: '64467130203',
     customerName: 'Logesh Vishwanathan',
-    productName:
-     '',
+    productName: '',
     orderDate: '2026-11-25',
     originCity: 'One Deira Mall, Dubai, UAE',
     destinationCity: 'Coimbatore, India',
     deliveryAddress: 'Coimbatore, Tamil Nadu, India',
+      truckBetweenTransitAndOut: true,
     estimatedDelivery: '2026-12-12',
     updates: [
       {
@@ -626,7 +546,7 @@ window.CUSTOMERS = [
         date: '2026-12-02',
         time: '12:00',
         location: 'Dubai, UAE',
-        status: 'InTransit',
+        status: 'In Transit',
         notes: 'Parcel move from Dubai to Bombay, India',
       },
       {
@@ -636,12 +556,13 @@ window.CUSTOMERS = [
         status: 'In Transit',
         notes: 'Parcel reach Bombay.',
       },
-       {
+      {
         date: '2026-12-05',
         time: '12:00',
         location: 'Bombay, India',
         status: 'In Transit',
-        notes: 'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
+        notes:
+          'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
       },
       {
         date: '2026-12-07',
@@ -651,16 +572,16 @@ window.CUSTOMERS = [
         notes: 'Paperwork Clearance Finished.',
       },
       {
-        date: '',
-        time: '',
+        date: '2026-12-09',
+        time: '09:00',
         location: 'Bombay to Coimbatore, India',
         status: 'In Transit',
-        notes: 'Parcel moves between courier hubs and destinations (Bombay to Coimbatore).',
+        notes: 'Courier started from Bombay to Coimbatore.',
       },
       {
         date: '',
         time: '',
-        location: 'Coimbatore to Dindigul, Tamil Nadu, India',
+        location: 'Coimbatore, Tamil Nadu, India',
         status: 'Out for Delivery',
         notes: 'Parcel is with the local delivery agent.',
       },
@@ -673,15 +594,15 @@ window.CUSTOMERS = [
       },
     ],
   },
-   {
+  {
     trackingId: '64467130204',
     customerName: 'Jose Jim Jetly',
-    productName:
-     '',
+    productName: '',
     orderDate: '2026-11-25',
     originCity: 'One Deira Mall, Dubai, UAE',
     destinationCity: 'Coimbatore, India',
     deliveryAddress: 'Coimbatore, Tamil Nadu, India',
+    truckBetweenTransitAndOut: true,
     estimatedDelivery: '2026-12-12',
     updates: [
       {
@@ -730,7 +651,7 @@ window.CUSTOMERS = [
         date: '2026-12-02',
         time: '12:00',
         location: 'Dubai, UAE',
-        status: 'InTransit',
+        status: 'In Transit',
         notes: 'Parcel move from Dubai to Bombay, India',
       },
       {
@@ -740,12 +661,13 @@ window.CUSTOMERS = [
         status: 'In Transit',
         notes: 'Parcel reach Bombay.',
       },
-       {
+      {
         date: '2026-12-05',
         time: '12:00',
         location: 'Bombay, India',
         status: 'In Transit',
-        notes: 'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
+        notes:
+          'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
       },
       {
         date: '2026-12-07',
@@ -755,16 +677,16 @@ window.CUSTOMERS = [
         notes: 'Paperwork Clearance Finished.',
       },
       {
-        date: '',
-        time: '',
+        date: '2026-12-09',
+        time: '09:00',
         location: 'Bombay to Coimbatore, India',
         status: 'In Transit',
-        notes: 'Parcel moves between courier hubs and destinations (Bombay to Coimbatore).',
+        notes: 'Courier started from Bombay to Coimbatore.',
       },
       {
         date: '',
         time: '',
-        location: 'Coimbatore to Dindigul, Tamil Nadu, India',
+        location: 'Coimbatore, Tamil Nadu, India',
         status: 'Out for Delivery',
         notes: 'Parcel is with the local delivery agent.',
       },
@@ -777,11 +699,10 @@ window.CUSTOMERS = [
       },
     ],
   },
-    {
+  {
     trackingId: '64467130205',
     customerName: 'Mohammed Yakoob',
-    productName:
-     '18 Pro Max 256 burgundy',
+    productName: '18 Pro Max 256 burgundy',
     orderDate: '2026-12-04',
     originCity: 'One Deira Mall, Dubai, UAE',
     destinationCity: 'Coimbatore, India',
@@ -817,7 +738,7 @@ window.CUSTOMERS = [
         notes: 'Product is checked, packed and prepared for shipping.',
       },
       {
-        date: '',
+        date: '2026-12-09',
         time: '',
         location: 'Dubai, UAE',
         status: 'Shipment Booked',
@@ -834,7 +755,7 @@ window.CUSTOMERS = [
         date: '',
         time: '',
         location: 'Dubai, UAE',
-        status: 'InTransit',
+        status: 'In Transit',
         notes: 'Parcel move from Dubai to Bombay, India',
       },
       {
@@ -844,12 +765,13 @@ window.CUSTOMERS = [
         status: 'In Transit',
         notes: 'Parcel reach Bombay.',
       },
-       {
-        date: ' ',
-        time: ' ',
+      {
+        date: '',
+        time: '',
         location: 'Bombay, India',
         status: 'In Transit',
-        notes: 'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
+        notes:
+          'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
       },
       {
         date: '',
@@ -861,7 +783,7 @@ window.CUSTOMERS = [
       {
         date: '',
         time: '',
-        location: 'Coimbatore to Dindigul, Tamil Nadu, India',
+        location: 'Coimbatore, Tamil Nadu, India',
         status: 'Out for Delivery',
         notes: 'Parcel is with the local delivery agent.',
       },
@@ -877,12 +799,11 @@ window.CUSTOMERS = [
   {
     trackingId: '64467130206',
     customerName: 'Himanshu Dattatray',
-    productName:
-     '18 Pro 2 units, 18 Pro Max 2 units',
+    productName: '18 Pro 2 units, 18 Pro Max 2 units',
     orderDate: '2026-11-30',
     originCity: 'One Deira Mall, Dubai, UAE',
     destinationCity: 'Cochin, India',
-    deliveryAddress: 'Bombay, Tamil Nadu, India',
+    deliveryAddress: 'Bombay, Maharashtra, India',
     estimatedDelivery: '2026-12-20',
     updates: [
       {
@@ -931,7 +852,7 @@ window.CUSTOMERS = [
         date: '2026-12-07',
         time: '11:00',
         location: 'Dubai, UAE',
-        status: 'InTransit',
+        status: 'In Transit',
         notes: 'Parcel move from Dubai to Cochin, India',
       },
       {
@@ -941,12 +862,13 @@ window.CUSTOMERS = [
         status: 'In Transit',
         notes: 'Parcel reach Cochin.',
       },
-       {
+      {
         date: '',
         time: '',
         location: 'Cochin, India',
         status: 'In Transit',
-        notes: 'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
+        notes:
+          'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
       },
       {
         date: '',
@@ -958,14 +880,14 @@ window.CUSTOMERS = [
       {
         date: '',
         time: '',
-        location: 'Coimbatore to Bombay, Tamil Nadu, India',
+        location: 'Coimbatore to Bombay, Maharashtra, India',
         status: 'Out for Delivery',
         notes: 'Parcel is with the local delivery agent.',
       },
       {
         date: '',
         time: '',
-        location: 'Cochin, Tamil Nadu, India',
+        location: 'Bombay, Maharashtra, India',
         status: 'Delivered',
         notes: 'Customer receives the product and delivery is confirmed.',
       },
@@ -974,8 +896,7 @@ window.CUSTOMERS = [
   {
     trackingId: '64467130207',
     customerName: 'Haja',
-    productName:
-     '18 Pro Max 256 gb',
+    productName: '18 Pro Max 256 gb',
     orderDate: '2026-12-07',
     originCity: 'One Deira Mall, Dubai, UAE',
     destinationCity: 'Coimbatore, India',
@@ -1004,7 +925,7 @@ window.CUSTOMERS = [
         notes: 'Admin verifies the order, product, quantity and customer details.',
       },
       {
-        date: '',
+        date: '2026-12-09',
         time: '',
         location: 'One Deira Mall, Dubai, UAE',
         status: 'Packed',
@@ -1028,7 +949,7 @@ window.CUSTOMERS = [
         date: '',
         time: '',
         location: 'Dubai, UAE',
-        status: 'InTransit',
+        status: 'In Transit',
         notes: 'Parcel move from Dubai to Bombay, India',
       },
       {
@@ -1038,12 +959,13 @@ window.CUSTOMERS = [
         status: 'In Transit',
         notes: 'Parcel reach Bombay.',
       },
-       {
+      {
         date: '',
         time: '',
         location: 'Bombay, India',
         status: 'In Transit',
-        notes: 'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
+        notes:
+          'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
       },
       {
         date: '',
@@ -1055,7 +977,7 @@ window.CUSTOMERS = [
       {
         date: '',
         time: '',
-        location: 'Coimbatore ',
+        location: 'Coimbatore, Tamil Nadu, India',
         status: 'Out for Delivery',
         notes: 'Parcel is with the local delivery agent.',
       },
@@ -1068,13 +990,12 @@ window.CUSTOMERS = [
       },
     ],
   },
-   {
+  {
     trackingId: '64467130208',
     customerName: 'Suriya Prabakaran GT',
-    productName:
-     '18 Pro 256 Burgundy',
+    productName: '18 Pro 256 Burgundy',
     orderDate: '2026-12-07',
-    originCity: 'Honkong, China',
+    originCity: 'Hong Kong, China',
     destinationCity: 'Coimbatore, India',
     deliveryAddress: 'Coimbatore, Tamil Nadu, India',
     estimatedDelivery: '2027-01-12',
@@ -1096,37 +1017,37 @@ window.CUSTOMERS = [
       {
         date: '2026-12-07',
         time: '',
-        location: 'Honkong, China',
+        location: 'Hong Kong, China',
         status: 'Order Processing',
         notes: 'Admin verifies the order, product, quantity and customer details.',
       },
       {
-        date: '',
+        date: '2026-12-09',
         time: '',
-        location: 'Honkong, China',
+        location: 'Hong Kong, China',
         status: 'Packed',
         notes: 'Product is checked, packed and prepared for shipping.',
       },
       {
         date: '',
         time: '',
-        location: 'Honkong, China',
+        location: 'Hong Kong, China',
         status: 'Shipment Booked',
         notes: 'Courier company is selected and shipment is booked.',
       },
       {
         date: '',
         time: '',
-        location: 'Honkong, China',
+        location: 'Hong Kong, China',
         status: 'Picked Up',
         notes: 'Courier collects the parcel.',
       },
       {
         date: '',
         time: '',
-        location: 'Honkong, China',
-        status: 'InTransit',
-        notes: 'Parcel move from Honkong to Bombay, India',
+        location: 'Hong Kong, China',
+        status: 'In Transit',
+        notes: 'Parcel move from Hong Kong to Bombay, India',
       },
       {
         date: '',
@@ -1135,12 +1056,13 @@ window.CUSTOMERS = [
         status: 'In Transit',
         notes: 'Parcel reach Bombay.',
       },
-       {
+      {
         date: '',
         time: '',
         location: 'Bombay, India',
         status: 'In Transit',
-        notes: 'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
+        notes:
+          'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
       },
       {
         date: '',
@@ -1152,7 +1074,7 @@ window.CUSTOMERS = [
       {
         date: '',
         time: '',
-        location: 'Coimbatore ',
+        location: 'Coimbatore, Tamil Nadu, India',
         status: 'Out for Delivery',
         notes: 'Parcel is with the local delivery agent.',
       },
@@ -1165,4 +1087,199 @@ window.CUSTOMERS = [
       },
     ],
   },
+  {
+    trackingId: '64467130209',
+    customerName: 'Sathish',
+    productName: '18 Pro Max 256 burgundy',
+    orderDate: '2026-12-08',
+    originCity: 'One Deira Mall, Dubai, UAE',
+    destinationCity: 'Coimbatore, India',
+    deliveryAddress: 'Coimbatore, Tamil Nadu, India',
+    estimatedDelivery: '2026-12-30',
+    updates: [
+      {
+        date: '2026-12-08',
+        time: '10:00',
+        location: 'One Deira Mall, Dubai, UAE',
+        status: 'Order Placed',
+        notes: 'Customer purchases a product through the website.',
+      },
+      {
+        date: '2026-12-08',
+        time: '11:00',
+        location: 'One Deira Mall, Dubai, UAE',
+        status: 'Payment Confirmed',
+        notes: 'Payment is verified (UPI, card, cash on delivery, etc.).',
+      },
+      {
+        date: '2026-12-08',
+        time: '16:00',
+        location: 'One Deira Mall, Dubai, UAE',
+        status: 'Order Processing',
+        notes: 'Admin verifies the order, product, quantity and customer details.',
+      },
+      {
+        date: '',
+        time: '',
+        location: 'One Deira Mall, Dubai, UAE',
+        status: 'Packed',
+        notes: 'Product is checked, packed and prepared for shipping.',
+      },
+      {
+        date: '',
+        time: '',
+        location: 'Dubai, UAE',
+        status: 'Shipment Booked',
+        notes: 'Courier company is selected and shipment is booked.',
+      },
+      {
+        date: '',
+        time: '',
+        location: 'Dubai, UAE',
+        status: 'Picked Up',
+        notes: 'Courier collects the parcel.',
+      },
+      {
+        date: '',
+        time: '',
+        location: 'Dubai, UAE',
+        status: 'In Transit',
+        notes: 'Parcel move from Dubai to Bombay, India',
+      },
+      {
+        date: '',
+        time: '',
+        location: 'Bombay, India',
+        status: 'In Transit',
+        notes: 'Parcel reach Bombay.',
+      },
+      {
+        date: '',
+        time: '',
+        location: 'Bombay, India',
+        status: 'In Transit',
+        notes:
+          'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
+      },
+      {
+        date: '',
+        time: '',
+        location: 'Bombay to Coimbatore, India',
+        status: 'In Transit',
+        notes: 'Parcel moves between courier hubs and destinations (Bombay to Coimbatore).',
+      },
+      {
+        date: '',
+        time: '',
+        location: 'Coimbatore, Tamil Nadu, India',
+        status: 'Out for Delivery',
+        notes: 'Parcel is with the local delivery agent.',
+      },
+      {
+        date: '',
+        time: '',
+        location: 'Coimbatore, Tamil Nadu, India',
+        status: 'Delivered',
+        notes: 'Customer receives the product and delivery is confirmed.',
+      },
+    ],
+  },
+   {
+    trackingId: '64467130210',
+    customerName: 'Mukesh Bharathi',
+    productName: '18 Pro Max 256 burgundy',
+    orderDate: '2026-12-08',
+    originCity: 'One Deira Mall, Dubai, UAE',
+    destinationCity: 'Coimbatore, India',
+    deliveryAddress: 'Coimbatore, Tamil Nadu, India',
+    estimatedDelivery: '2026-12-30',
+    updates: [
+      {
+        date: '2026-12-08',
+        time: '10:00',
+        location: 'One Deira Mall, Dubai, UAE',
+        status: 'Order Placed',
+        notes: 'Customer purchases a product through the website.',
+      },
+      {
+        date: '2026-12-08',
+        time: '11:00',
+        location: 'One Deira Mall, Dubai, UAE',
+        status: 'Payment Confirmed',
+        notes: 'Payment is verified (UPI, card, cash on delivery, etc.).',
+      },
+      {
+        date: '2026-12-08',
+        time: '16:00',
+        location: 'One Deira Mall, Dubai, UAE',
+        status: 'Order Processing',
+        notes: 'Admin verifies the order, product, quantity and customer details.',
+      },
+      {
+        date: '',
+        time: '',
+        location: 'One Deira Mall, Dubai, UAE',
+        status: 'Packed',
+        notes: 'Product is checked, packed and prepared for shipping.',
+      },
+      {
+        date: '',
+        time: '',
+        location: 'Dubai, UAE',
+        status: 'Shipment Booked',
+        notes: 'Courier company is selected and shipment is booked.',
+      },
+      {
+        date: '',
+        time: '',
+        location: 'Dubai, UAE',
+        status: 'Picked Up',
+        notes: 'Courier collects the parcel.',
+      },
+      {
+        date: '',
+        time: '',
+        location: 'Dubai, UAE',
+        status: 'In Transit',
+        notes: 'Parcel move from Dubai to Bombay, India',
+      },
+      {
+        date: '',
+        time: '',
+        location: 'Bombay, India',
+        status: 'In Transit',
+        notes: 'Parcel reach Bombay.',
+      },
+      {
+        date: '',
+        time: '',
+        location: 'Bombay, India',
+        status: 'In Transit',
+        notes:
+          'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
+      },
+      {
+        date: '',
+        time: '',
+        location: 'Bombay to Coimbatore, India',
+        status: 'In Transit',
+        notes: 'Parcel moves between courier hubs and destinations (Bombay to Coimbatore).',
+      },
+      {
+        date: '',
+        time: '',
+        location: 'Coimbatore, Tamil Nadu, India',
+        status: 'Out for Delivery',
+        notes: 'Parcel is with the local delivery agent.',
+      },
+      {
+        date: '',
+        time: '',
+        location: 'Coimbatore, Tamil Nadu, India',
+        status: 'Delivered',
+        notes: 'Customer receives the product and delivery is confirmed.',
+      },
+    ],
+  },
+
 ];

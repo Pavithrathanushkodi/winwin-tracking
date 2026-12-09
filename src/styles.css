@@ -496,6 +496,89 @@ button {
   }
 }
 
+.shipment-alert-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.875rem;
+  padding: 1rem 1.25rem;
+  background-color: #fffbeb;
+  border: 1px solid #f59e0b;
+  border-left: 4px solid #d97706;
+  border-radius: 0.75rem;
+  color: #78350f;
+}
+
+.shipment-alert-icon {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.5rem;
+  background-color: #fef3c7;
+  color: #b45309;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.shipment-alert-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.shipment-alert-title {
+  font-family: var(--font-display);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: #92400e;
+}
+
+.shipment-alert-message {
+  margin-top: 0.2rem;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: #78350f;
+}
+
+.timeline-item-flush {
+  padding-bottom: 1.25rem !important;
+}
+
+.timeline-truck-gap {
+  position: relative;
+  height: 6.25rem;
+  list-style: none;
+}
+
+.timeline-truck-line-top {
+  position: absolute;
+  left: 13px;
+  top: 0;
+  height: 1rem;
+  width: 2px;
+  background-color: rgba(212, 175, 55, 0.7);
+  z-index: 1;
+}
+
+.timeline-truck-line-bottom {
+  position: absolute;
+  left: 13px;
+  top: 1.75rem;
+  bottom: 0;
+  width: 2px;
+  background-color: #e5e5e5;
+  z-index: 1;
+}
+
+.timeline-truck-line-bottom-done {
+  background-color: rgba(212, 175, 55, 0.7);
+}
+
+.timeline-truck-rail-marker {
+  top: 0.25rem;
+  z-index: 2;
+}
+
 .dossier-card {
   background-color: var(--bg-white);
   border: 1px solid var(--border-light);
@@ -1263,47 +1346,4 @@ button {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
-}
-.shipment-alert-banner {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.875rem;
-  padding: 1rem 1.25rem;
-  background-color: #fffbeb;
-  border: 1px solid #f59e0b;
-  border-left: 4px solid #d97706;
-  border-radius: 0.75rem;
-  color: #78350f;
-}
-
-.shipment-alert-icon {
-  width: 2rem;
-  height: 2rem;
-  border-radius: 0.5rem;
-  background-color: #fef3c7;
-  color: #b45309;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  margin-top: 0.1rem;
-}
-
-.shipment-alert-body {
-  flex: 1;
-  min-width: 0;
-}
-
-.shipment-alert-title {
-  font-family: var(--font-display);
-  font-size: 0.9375rem;
-  font-weight: 700;
-  color: #92400e;
-}
-
-.shipment-alert-message {
-  margin-top: 0.2rem;
-  font-size: 0.8125rem;
-  line-height: 1.5;
-  color: #78350f;
 }
