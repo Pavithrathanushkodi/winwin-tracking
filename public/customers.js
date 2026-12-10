@@ -753,15 +753,15 @@ window.CUSTOMERS = [
         notes: 'Courier company is selected and shipment is booked.',
       },
       {
-        date: '',
-        time: '',
+        date: '2026-12-10',
+        time: '10:00',
         location: 'Dubai, UAE',
         status: 'Picked Up',
         notes: 'Courier collects the parcel.',
       },
       {
-        date: '',
-        time: '',
+        date: '2026-12-10',
+        time: '14:00',
         location: 'Dubai, UAE',
         status: 'In Transit',
         notes: 'Parcel move from Dubai to Bombay, India',
@@ -812,6 +812,7 @@ window.CUSTOMERS = [
     originCity: 'One Deira Mall, Dubai, UAE',
     destinationCity: 'Cochin, India',
     deliveryAddress: 'Bombay, Maharashtra, India',
+    
     estimatedDelivery: '2026-12-20',
     updates: [
       {
@@ -864,7 +865,7 @@ window.CUSTOMERS = [
         notes: 'Parcel move from Dubai to Cochin, India',
       },
       {
-        date: '',
+        date: '2026-12-10',
         time: '',
         location: 'Cochin, India',
         status: 'In Transit',
@@ -1051,8 +1052,8 @@ window.CUSTOMERS = [
         notes: 'Courier collects the parcel.',
       },
       {
-        date: '',
-        time: '',
+        date: '2026-12-10',
+        time: '15:00',
         location: 'Hong Kong, China',
         status: 'In Transit',
         notes: 'Parcel move from Hong Kong to Bombay, India',
