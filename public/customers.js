@@ -368,6 +368,20 @@ window.CUSTOMERS = [
         location: 'Dubai to Bombay, UAE',
         status: 'In Transit',
         notes: 'Parcel moves between courier hubs and destinations (Dubai To Bombay).',
+}, 
+        {
+        date: '',
+        time: '',
+        location: 'Bombay, India',
+        status: 'In Transit',
+        notes: 'Parcel Reach on Bombay.',
+      },
+      {
+        date: '',
+        time: '',
+        location: 'Bombay, India',
+        status: 'In Transit',
+        notes: 'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
       },
       {
         date: '',
@@ -1149,8 +1163,8 @@ window.CUSTOMERS = [
         notes: 'Courier collects the parcel.',
       },
       {
-        date: '',
-        time: '',
+        date: '2026-12-11',
+        time: '17:00',
         location: 'Dubai, UAE',
         status: 'In Transit',
         notes: 'Parcel move from Dubai to Bombay, India',
@@ -1246,8 +1260,8 @@ window.CUSTOMERS = [
         notes: 'Courier collects the parcel.',
       },
       {
-        date: '',
-        time: '',
+        date: '2026-12-11',
+        time: '17:00',
         location: 'Dubai, UAE',
         status: 'In Transit',
         notes: 'Parcel move from Dubai to Bombay, India',
