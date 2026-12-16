@@ -163,8 +163,8 @@ window.CUSTOMERS = [
         notes: 'Parcel Move from Dubai to Bombay.',
       },
       {
-        date: '',
-        time: '',
+        date: '2026-12-16',
+        time: '1:00',
         location: 'Bombay, India',
         status: 'In Transit',
         notes: 'Parcel Reach Bombay',
@@ -415,7 +415,7 @@ window.CUSTOMERS = [
     destinationCity: 'Coimbatore, India',
     deliveryAddress: 'Coimbatore, Tamil Nadu, India',
     truckBetweenTransitAndOut: true,
-    estimatedDelivery: '2026-12-12',
+    estimatedDelivery: '2026-12-22',
     updates: [
       {
         date: '2026-11-25',
@@ -496,6 +496,13 @@ window.CUSTOMERS = [
         notes: 'Parcel moves between courier hubs and destinations (Bombay to Coimbatore).',
       },
       {
+        date: '2026-12-16',
+        time: '',
+        location: 'Bangalore, India',
+        status: 'In Transit',
+        notes: 'Parcel Reach Bangalore',
+      },
+      {
         date: '',
         time: '',
         location: 'Coimbatore, Tamil Nadu, India',
@@ -520,7 +527,7 @@ window.CUSTOMERS = [
     destinationCity: 'Coimbatore, India',
     deliveryAddress: 'Coimbatore, Tamil Nadu, India',
       truckBetweenTransitAndOut: true,
-    estimatedDelivery: '2026-12-12',
+    estimatedDelivery: '2026-12-22',
     updates: [
       {
         date: '2026-11-25',
@@ -599,6 +606,13 @@ window.CUSTOMERS = [
         location: 'Bombay to Coimbatore, India',
         status: 'In Transit',
         notes: 'Courier started from Bombay to Coimbatore.',
+      },
+       {
+        date: '2026-12-16',
+        time: '09:00',
+        location: 'Bombay to Coimbatore, India',
+        status: 'In Transit',
+        notes: 'Parcel reach Bangalore.',
       },
       {
         date: '',
@@ -625,7 +639,7 @@ window.CUSTOMERS = [
     destinationCity: 'Coimbatore, India',
     deliveryAddress: 'Coimbatore, Tamil Nadu, India',
     truckBetweenTransitAndOut: true,
-    estimatedDelivery: '2026-12-12',
+    estimatedDelivery: '2026-12-22',
     updates: [
       {
         date: '2026-11-25',
@@ -704,6 +718,13 @@ window.CUSTOMERS = [
         location: 'Bombay to Coimbatore, India',
         status: 'In Transit',
         notes: 'Courier started from Bombay to Coimbatore.',
+      },
+      {
+        date: '2026-12-16',
+        time: '09:00',
+        location: 'Bangalore, India',
+        status: 'In Transit',
+        notes: 'Parcel reach Bangalore.',
       },
       {
         date: '',
@@ -898,7 +919,7 @@ window.CUSTOMERS = [
         time: '',
         location: 'Cochin to Coimbatore, India',
         status: 'In Transit',
-        notes: 'Parcel moves between courier hubs and destinations (Cochin to Coimbatore).',
+        notes: 'Parcel moves between courier hubs and destinations ',
       },
       {
         date: '',
