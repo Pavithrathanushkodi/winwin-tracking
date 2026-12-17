@@ -1678,14 +1678,14 @@ window.CUSTOMERS = [
     updates: [
       {
         date: '2026-12-17',
-        time: '10:00',
+        time: '',
         location: 'One Deira Mall, Dubai, UAE',
         status: 'Order Placed',
         notes: 'Customer purchases a product through the website.',
       },
       {
         date: '2026-12-17',
-        time: '11:00',
+        time: '',
         location: 'One Deira Mall, Dubai, UAE',
         status: 'Payment Confirmed',
         notes: 'Payment is verified (UPI, card, cash on delivery, etc.).',
@@ -1698,8 +1698,8 @@ window.CUSTOMERS = [
         notes: 'Admin verifies the order, product, quantity and customer details.',
       },
       {
-        date: '',
-        time: '',
+        date: '2026-12-17',
+        time: '18:00',
         location: 'One Deira Mall, Dubai, UAE',
         status: 'Packed',
         notes: 'Product is checked, packed and prepared for shipping.',
