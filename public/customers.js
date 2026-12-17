@@ -1668,7 +1668,7 @@ window.CUSTOMERS = [
   },
   {
     trackingId: '64467130215',
-    customerName: 'Charan Rajayoga',
+    customerName: 'Yazhini',
     productName: '17 Pro 512',
     orderDate: '2026-12-17',
     originCity: 'One Deira Mall, Dubai, UAE',
