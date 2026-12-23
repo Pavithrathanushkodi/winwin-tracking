@@ -281,6 +281,13 @@ window.CUSTOMERS = [
         status: 'In Transit',
         notes: 'Parcel moves between courier hubs and destinations (Bombay to Coimbatore).',
       },
+       {
+        date: '2026-12-23',
+        time: '1:00',
+        location: 'Bangalore, India',
+        status: 'In Transit',
+        notes: 'Parcel reach bangalore',
+      },
       {
         date: '',
         time: '',
