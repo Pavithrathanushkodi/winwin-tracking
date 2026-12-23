@@ -191,13 +191,21 @@ function renderShipmentResult(shipment) {
   const deliveryAddress = getField(shipment, 'deliveryAddress', 'address');
   const estimatedDelivery = getField(shipment, 'estimatedDelivery', 'deliveryDate');
 
+  const normalizeTimeForSort = (timeStr) => {
+    const t = String(timeStr || '').trim();
+    if (!t) return '00:00';
+    const match = /^(\d{1,2}):(\d{2})$/.exec(t);
+    if (!match) return t;
+    return `${match[1].padStart(2, '0')}:${match[2]}`;
+  };
+
   const rawUpdates = Array.isArray(shipment.updates) ? shipment.updates : [];
   const datedUpdates = rawUpdates
     .map((u, i) => ({ u, i }))
     .filter((entry) => hasStepDate(entry.u))
     .sort((a, b) => {
-      const dtA = `${String(a.u.date).trim()}T${a.u.time || '00:00'}`;
-      const dtB = `${String(b.u.date).trim()}T${b.u.time || '00:00'}`;
+      const dtA = `${String(a.u.date).trim()}T${normalizeTimeForSort(a.u.time)}`;
+      const dtB = `${String(b.u.date).trim()}T${normalizeTimeForSort(b.u.time)}`;
       const cmp = dtA.localeCompare(dtB);
       return cmp !== 0 ? cmp : a.i - b.i;
     })
@@ -639,3 +647,4 @@ document.addEventListener('DOMContentLoaded', () => {
     performSearch(urlTrackingId);
   }
 });
+
