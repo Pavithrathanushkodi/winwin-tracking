@@ -952,7 +952,7 @@ window.CUSTOMERS = [
     originCity: 'One Deira Mall, Dubai, UAE',
     destinationCity: 'Coimbatore, India',
     deliveryAddress: 'Coimbatore, Tamil Nadu, India',
-    estimatedDelivery: '2026-12-27',
+    estimatedDelivery: '2027-01-03',
     updates: [
       {
         date: '2026-12-07',
