@@ -22,7 +22,7 @@
  */
 
 window.CUSTOMERS = [
-  {
+{
     trackingId: '64467130195',
     customerName: 'Vijay',
     productName:
@@ -102,8 +102,8 @@ window.CUSTOMERS = [
         notes: 'Customer receives the product and delivery is confirmed.',
       },
     ],
-  },
-  {
+},
+{
     trackingId: '64467130196',
     customerName: 'RamShankar',
     productName: '15 Pro Max natural 2 esim',
@@ -199,8 +199,8 @@ window.CUSTOMERS = [
         notes: 'Customer receives the product and delivery is confirmed.',
       },
     ],
-  },
-  {
+},
+{
     trackingId: '64467130199',
     customerName: 'Dhanesh',
     productName: '18 Pro Max 512 GB',
@@ -303,19 +303,19 @@ window.CUSTOMERS = [
         notes: 'Customer receives the product and delivery is confirmed.',
       },
     ],
-  },
+},
   // {
   //   trackingId: '64467130200',
   //   customerName: 'Pranav Shyam',
   //   productName: '18 Duo 512 GB silver 1Pc',
-  //   orderDate: '2026-10-24',
+  //   orderDate: '2026-10-2
   //   originCity: 'One Deira Mall, Dubai, UAE',
   //   destinationCity: 'Coimbatore, India',
   //   deliveryAddress: 'Coimbatore, Tamil Nadu, India',
   //   estimatedDelivery: '2026-12-08',
   //   updates: [ ... ],
   // },
-  {
+{
     trackingId: '64467130201',
     customerName: 'Haneefa',
     productName: '18 Pro 3 burgundy',
@@ -412,8 +412,8 @@ window.CUSTOMERS = [
         notes: 'Customer receives the product and delivery is confirmed.',
       },
     ],
-  },
-  {
+},
+{
     trackingId: '64467130202',
     customerName: 'Aditya Ranganathan',
     productName: '18 Pro 2 units, 18 Pro Max 2 Units',
@@ -524,8 +524,8 @@ window.CUSTOMERS = [
         notes: 'Customer receives the product and delivery is confirmed.',
       },
     ],
-  },
-  {
+},
+{
     trackingId: '64467130203',
     customerName: 'Logesh Vishwanathan',
     productName: '',
@@ -636,8 +636,8 @@ window.CUSTOMERS = [
         notes: 'Customer receives the product and delivery is confirmed.',
       },
     ],
-  },
-  {
+},
+{
     trackingId: '64467130204',
     customerName: 'Jose Jim Jetly',
     productName: '',
@@ -748,8 +748,8 @@ window.CUSTOMERS = [
         notes: 'Customer receives the product and delivery is confirmed.',
       },
     ],
-  },
-  {
+},
+{
     trackingId: '64467130205',
     customerName: 'Mohammed Yakoob',
     productName: '18 Pro Max 256 burgundy',
@@ -845,8 +845,8 @@ window.CUSTOMERS = [
         notes: 'Customer receives the product and delivery is confirmed.',
       },
     ],
-  },
-  {
+},
+{
     trackingId: '64467130206',
     customerName: 'Himanshu Dattatray',
     productName: '18 Pro 2 units, 18 Pro Max 2 units',
@@ -943,8 +943,8 @@ window.CUSTOMERS = [
         notes: 'Customer receives the product and delivery is confirmed.',
       },
     ],
-  },
-  {
+},
+{
     trackingId: '64467130207',
     customerName: 'Haja',
     productName: '18 Pro Max 256 gb',
@@ -1040,8 +1040,8 @@ window.CUSTOMERS = [
         notes: 'Customer receives the product and delivery is confirmed.',
       },
     ],
-  },
-  {
+},
+{
     trackingId: '64467130208',
     customerName: 'Suriya Prabakaran GT',
     productName: '18 Pro 256 Burgundy',
@@ -1137,8 +1137,8 @@ window.CUSTOMERS = [
         notes: 'Customer receives the product and delivery is confirmed.',
       },
     ],
-  },
-  {
+},
+{
     trackingId: '64467130209',
     customerName: 'Sathish',
     productName: '18 Pro 256 burgundy',
@@ -1234,8 +1234,8 @@ window.CUSTOMERS = [
         notes: 'Customer receives the product and delivery is confirmed.',
       },
     ],
-  },
-   {
+},
+{
     trackingId: '64467130210',
     customerName: 'Mukesh Bharathi',
     productName: '18 Pro 256 burgundy',
@@ -1303,7 +1303,7 @@ window.CUSTOMERS = [
       },
       {
         date: '2026-12-24',
-        time: '',
+        time: '13:00',
         location: 'Bombay, India',
         status: 'In Transit',
         notes:
@@ -1331,7 +1331,7 @@ window.CUSTOMERS = [
         notes: 'Customer receives the product and delivery is confirmed.',
       },
     ],
-  },
+},
   //  {
   //   trackingId: '64467130211',
   //   customerName: 'Kumaravelan',
@@ -1429,7 +1429,7 @@ window.CUSTOMERS = [
   //     },
   //   ],
   // },
- {
+{
     trackingId: '64467130212',
     customerName: 'Vicky',
     productName: '18 Pro Max 256 burgundy(3), 18 Pro 512 burgundy(2), 17 pro 256gb(4),17 pro max 256(4),15 pro max 256(3), 15 pro 256(1),15 pro max 512(2),14 pro(4),14 pro max(2),16 pro(2),16 pro max(1),18 Duo 512gb white(1)',
@@ -1478,8 +1478,8 @@ window.CUSTOMERS = [
         notes: 'Customer receives the product and delivery is confirmed.',
       },
     ],
-  },
- {
+},
+{
     trackingId: '64467130213',
     customerName: 'Karthi',
     productName: '15 Pro Max 256Gb natural titanium 2esim usa',
@@ -1575,8 +1575,8 @@ window.CUSTOMERS = [
         notes: 'Customer receives the product and delivery is confirmed.',
       },
     ],
-  },
-   {
+},
+{
     trackingId: '64467130214',
     customerName: 'Charan Rajayoga',
     productName: '18 Pro 256 burgundy 2 esim',
@@ -1636,8 +1636,8 @@ window.CUSTOMERS = [
         notes: 'Parcel move from Dubai to Bombay, India',
       },
       {
-        date: '',
-        time: '',
+        date: '2026-12-26',
+        time: '17:00',
         location: 'Bombay, India',
         status: 'In Transit',
         notes: 'Parcel reach Bombay.',
@@ -1672,8 +1672,8 @@ window.CUSTOMERS = [
         notes: 'Customer receives the product and delivery is confirmed.',
       },
     ],
-  },
-  {
+},
+{
     trackingId: '64467130215',
     customerName: 'Yazhini',
     productName: '17 Pro 512',
@@ -1769,8 +1769,8 @@ window.CUSTOMERS = [
         notes: 'Customer receives the product and delivery is confirmed.',
       },
     ],
-  },
-  {
+},
+{
     trackingId: '64467130216',
     customerName: 'Vicy',
     productName: '18 pro max 256gb burgundy dual esim',
@@ -1866,8 +1866,8 @@ window.CUSTOMERS = [
         notes: 'Customer receives the product and delivery is confirmed.',
       },
     ],
-  },
-    {
+},
+{
     trackingId: '64467130217',
     customerName: 'Deepan Chakaravarthy',
     productName: '18 pro max 256gb burgundy dual esim',
@@ -1963,5 +1963,5 @@ window.CUSTOMERS = [
         notes: 'Customer receives the product and delivery is confirmed.',
       },
     ],
-  },
+},
 ];
