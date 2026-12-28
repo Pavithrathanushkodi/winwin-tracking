@@ -398,8 +398,8 @@ window.CUSTOMERS = [
         notes: 'Parcel moves between courier hubs and destinations (Bombay to Coimbatore).',
       },
       {
-        date: '',
-        time: '',
+        date: '2026-12-28',
+        time: '13:00',
         location: 'Coimbatore to Dindigul, Tamil Nadu, India',
         status: 'Out for Delivery',
         notes: 'Parcel is with the local delivery agent.',
