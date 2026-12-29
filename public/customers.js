@@ -1115,6 +1115,14 @@ window.CUSTOMERS = [
         notes:
           'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
       },
+       {
+        date: '2026-12-28',
+        time: '10:00',
+        location: 'Bombay, India',
+        status: 'In Transit',
+        notes:
+          'Parcel Move from Bombay to Bangalore',
+      },
       {
         date: '',
         time: '',
