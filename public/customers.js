@@ -1205,16 +1205,16 @@ window.CUSTOMERS = [
         notes: 'Parcel reach Bombay.',
       },
       {
-        date: '',
-        time: '',
+        date: '2026-12-28',
+        time: '10:00',
         location: 'Bombay, India',
         status: 'In Transit',
         notes:
           'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
       },
       {
-        date: '',
-        time: '',
+        date: '2026-12-28',
+        time: '17:00',
         location: 'Bombay to Coimbatore, India',
         status: 'In Transit',
         notes: 'Parcel moves between courier hubs and destinations (Bombay to Coimbatore).',
@@ -1830,8 +1830,8 @@ window.CUSTOMERS = [
         notes: 'Parcel move from Dubai to Bombay, India',
       },
       {
-        date: '',
-        time: '',
+        date: '2026-12-29',
+        time: '10:00',
         location: 'Bombay, India',
         status: 'In Transit',
         notes: 'Parcel reach Bombay.',
