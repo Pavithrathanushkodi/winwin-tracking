@@ -1487,6 +1487,20 @@ window.CUSTOMERS = [
         status: 'In Transit',
         notes: 'Parcel moves between courier hubs and destinations (Bombay to Chennai).',
       },
+       {
+        date: '2026-12-28',
+        time: '11:00',
+        location: 'Bombay to Bangalore, India',
+        status: 'In Transit',
+        notes: 'Parcel moves from Bombay to Bangalore.',
+      },
+       {
+        date: '',
+        time: '',
+        location: 'Bangalore, India',
+        status: 'In Transit',
+        notes: 'Parcel Reach Bangalore.',
+      },
       {
         date: '',
         time: '',
