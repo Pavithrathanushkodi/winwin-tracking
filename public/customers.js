@@ -169,20 +169,28 @@ window.CUSTOMERS = [
         status: 'In Transit',
         notes: 'Parcel Reach Bombay',
       },
-      // {
-      //   date: '2026-12-20',
-      //   time: '11:00',
-      //   location: 'Bombay, India',
-      //   status: 'In Transit',
-      //   notes:
-      //     'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
-      // },
       {
         date: '2026-12-20',
+        time: '11:00',
+        location: 'Bombay, India',
+        status: 'In Transit',
+        notes:
+          'Paperwork is in progress for this shipment. Delivery will be completed once the paperwork is finalized.',
+      },
+     
+      {
+        date: '2026-12-26',
         time: '1:00',
+        location: 'Bombay To Bangalore, India',
+        status: 'In Transit',
+        notes: 'Parcel moves from Bombay to Bangalore.',
+      },
+       {
+        date: '2026-12-29',
+        time: '12:00',
         location: 'Bombay To Coimbatore, India',
         status: 'In Transit',
-        notes: 'Parcel moves between courier hubs and destinations (Bombay to Coimbatore).',
+        notes: 'Parcel reach Bangalore.',
       },
       {
         date: '',
