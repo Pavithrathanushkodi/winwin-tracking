@@ -1263,7 +1263,7 @@ window.CUSTOMERS = [
     originCity: 'One Deira Mall, Dubai, UAE',
     destinationCity: 'Coimbatore, India',
     deliveryAddress: 'Coimbatore, Tamil Nadu, India',
-    estimatedDelivery: '2026-12-30',
+    
     updates: [
       {
         date: '2026-12-08',
