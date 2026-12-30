@@ -1,25 +1,4 @@
-/**
- * WIN WIN WIRELESS — SEPARATE CUSTOMER TRACKING DATA FILE (customers.js)
- * =============================================================================
- * Linked directly in index.html (<script src="/customers.js"></script>).
- *
- * COMPLETE 9-STEP SHIPMENT STATUSES:
- *   01. Order Placed
- *   02. Payment Confirmed
- *   03. Order Processing
- *   04. Packed
- *   05. Shipment Booked
- *   06. Picked Up
- *   07. In Transit
- *   08. Out for Delivery
- *   09. Delivered
- *
- * HOW TO UPDATE:
- * - Add or edit `date` & `time` on each step inside `updates: [ ... ]`.
- * - Steps with a `date` show as completed/active; the latest dated step
- *   automatically becomes Current Status & Where It Is Now.
- * - Steps with `date: ''` stay visible below as upcoming steps until updated.
- */
+
 
 window.CUSTOMERS = [
 {
@@ -1464,7 +1443,7 @@ window.CUSTOMERS = [
 {
     trackingId: '64467130212',
     customerName: 'Vicky',
-    productName: '18 Pro Max 256 burgundy(3), 18 Pro 512 burgundy(2), 17 pro 256gb(4),17 pro max 256(4),15 pro max 256(3), 15 pro 256(1),15 pro max 512(2),14 pro(4),14 pro max(2),16 pro(2),16 pro max(1),18 Duo 512gb white(1)',
+    productName: '18 Pro Max 256 burgundy(3), 18 Pro 512 burgundy(2), 17 pro 256gb(4),17 pro max 256(2),15 pro max 256(3),15 pro max 512(2),14 pro(4),14 pro max(2),16 pro(2),16 pro max(1),18 Duo 512gb white(1)',
     orderDate: '2026-12-08',
     originCity: 'Bombay, India',
     destinationCity: 'Chennai, India',
