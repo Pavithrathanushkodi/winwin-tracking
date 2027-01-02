@@ -2015,7 +2015,7 @@ window.CUSTOMERS = [
 {
     trackingId: '64467130218',
     customerName: 'CHENDUR',
-    productName: '18 pro max 256gb burgundy dual esim',
+    productName: '18 pro 256gb burgundy dual esim',
     orderDate: '2026-12-29',
     originCity: 'One Deira Mall, Dubai, UAE',
     destinationCity: 'Coimbatore, India',
